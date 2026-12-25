@@ -80310,15 +80310,11 @@
       "br": false,
       "r": [
         [
-          "Azul",
-          10
-        ],
-        [
           "Vermelho",
           10
         ],
         [
-          "Verde",
+          "Azul",
           10
         ],
         [
@@ -80326,7 +80322,7 @@
           10
         ],
         [
-          "Rosa",
+          "Verde",
           10
         ],
         [
@@ -80339,658 +80335,70 @@
         ],
         [
           "Roxo",
-          10
+          15
         ],
         [
           "Laranja",
-          10
+          15
         ],
         [
-          "Lilás",
-          10
+          "Rosa",
+          15
         ],
         [
           "Marrom",
-          10
+          15
         ],
         [
           "Cinza",
-          10
-        ],
-        [
-          "Ciano",
-          10
-        ],
-        [
-          "Magenta",
-          10
-        ],
-        [
-          "Bege",
-          10
+          15
         ],
         [
           "Dourado",
-          10
-        ],
-        [
-          "Bordô",
-          10
-        ],
-        [
-          "Prata",
-          10
-        ],
-        [
-          "Ocre",
-          10
-        ],
-        [
-          "Anil",
-          10
-        ],
-        [
-          "Sépia",
-          10
-        ],
-        [
-          "Cor-de-rosa",
-          10
-        ],
-        [
-          "Esmeralda",
-          10
-        ],
-        [
-          "Rosa-choque",
-          10
-        ],
-        [
-          "Violeta",
-          10
+          30
         ],
         [
           "Prateado",
-          10
+          30
         ],
         [
-          "Vinho",
-          10
+          "Bege",
+          30
         ],
         [
           "Turquesa",
-          10
+          30
         ],
         [
-          "Azul-marinho",
-          10
+          "Violeta",
+          30
         ],
         [
-          "Fúcsia",
-          10
+          "Magenta",
+          60
         ],
         [
-          "Salmão",
-          10
-        ],
-        [
-          "Verde-água",
-          10
-        ],
-        [
-          "Coral",
-          10
-        ],
-        [
-          "Creme",
-          10
+          "Ciano",
+          60
         ],
         [
           "Índigo",
-          10
+          60
         ],
         [
-          "Púrpura",
-          10
+          "Coral",
+          60
         ],
         [
-          "Nude",
-          10
-        ],
-        [
-          "Âmbar",
-          10
-        ],
-        [
-          "Cinza-grafite",
-          10
+          "Salmão",
+          60
         ],
         [
           "Lavanda",
-          10
-        ],
-        [
-          "Escarlate",
-          10
-        ],
-        [
-          "Grená",
-          10
+          85
         ],
         [
           "Mostarda",
-          10
-        ],
-        [
-          "Off-white",
-          10
-        ],
-        [
-          "Carmim",
-          10
-        ],
-        [
-          "Terracota",
-          10
-        ],
-        [
-          "Marsala",
-          10
-        ],
-        [
-          "Chartreuse",
-          10
-        ],
-        [
-          "Caramelo",
-          10
-        ],
-        [
-          "Azul-celeste",
-          10
-        ],
-        [
-          "Verde-oliva",
-          15
-        ],
-        [
-          "Verde-limão",
-          15
-        ],
-        [
-          "Azul-bebê",
-          15
-        ],
-        [
-          "Azul-royal",
-          15
-        ],
-        [
-          "Azul-petróleo",
-          15
-        ],
-        [
-          "Azul-claro",
-          15
-        ],
-        [
-          "Azul-escuro",
-          15
-        ],
-        [
-          "Azul-céu",
-          15
-        ],
-        [
-          "Berinjela",
-          15
-        ],
-        [
-          "Café",
-          15
-        ],
-        [
-          "Café-com-leite",
-          15
-        ],
-        [
-          "Canela",
-          15
-        ],
-        [
-          "Castanho",
-          15
-        ],
-        [
-          "Cereja",
-          15
-        ],
-        [
-          "Chocolate",
-          15
-        ],
-        [
-          "Cinza-claro",
-          15
-        ],
-        [
-          "Cinza-escuro",
-          15
-        ],
-        [
-          "Cor-de-laranja",
-          15
-        ],
-        [
-          "Jade",
-          15
-        ],
-        [
-          "Mel",
-          15
-        ],
-        [
-          "Menta",
-          15
-        ],
-        [
-          "Musgo",
-          15
-        ],
-        [
-          "Ouro",
-          15
-        ],
-        [
-          "Ouro-velho",
-          15
-        ],
-        [
-          "Pérola",
-          15
-        ],
-        [
-          "Petróleo",
-          15
-        ],
-        [
-          "Pistache",
-          15
-        ],
-        [
-          "Rosa-bebê",
-          15
-        ],
-        [
-          "Rosa-claro",
-          15
-        ],
-        [
-          "Rosé",
-          15
-        ],
-        [
-          "Rubi",
-          15
-        ],
-        [
-          "Terra",
-          15
-        ],
-        [
-          "Tijolo",
-          15
-        ],
-        [
-          "Verde-abacate",
-          15
-        ],
-        [
-          "Verde-bandeira",
-          15
-        ],
-        [
-          "Verde-claro",
-          15
-        ],
-        [
-          "Verde-escuro",
-          15
-        ],
-        [
-          "Verde-garrafa",
-          15
-        ],
-        [
-          "Verde-militar",
-          15
-        ],
-        [
-          "Verde-neon",
-          15
-        ],
-        [
-          "Vermelho-sangue",
-          30
-        ],
-        [
-          "Vermelho-vivo",
-          30
-        ],
-        [
-          "Vermelho-escuro",
-          30
-        ],
-        [
-          "Vermelho-tomate",
-          30
-        ],
-        [
-          "Vermelho-fogo",
-          30
-        ],
-        [
-          "Alaranjado",
-          30
-        ],
-        [
-          "Cru",
-          30
-        ],
-        [
-          "Abóbora",
-          30
-        ],
-        [
-          "Azul-elétrico",
-          30
-        ],
-        [
-          "Azul-noite",
-          30
-        ],
-        [
-          "Pardo",
-          30
-        ],
-        [
-          "Bronze",
-          30
-        ],
-        [
-          "Chumbo",
-          30
-        ],
-        [
-          "Marfim",
-          30
-        ],
-        [
-          "Champanhe",
-          30
-        ],
-        [
-          "Cobre",
-          30
-        ],
-        [
-          "Gelo",
-          30
-        ],
-        [
-          "Pêssego",
-          30
-        ],
-        [
-          "Cáqui",
-          30
-        ],
-        [
-          "Amarelo-ouro",
-          30
-        ],
-        [
-          "Amarelo-canário",
-          30
-        ],
-        [
-          "Amarelo-limão",
-          30
-        ],
-        [
-          "Ametista",
-          30
-        ],
-        [
-          "Aqua",
-          30
-        ],
-        [
-          "Areia",
-          30
-        ],
-        [
-          "Azul-turquesa",
-          30
-        ],
-        [
-          "Azul-piscina",
-          30
-        ],
-        [
-          "Azul-cobalto",
-          30
-        ],
-        [
-          "Azul-ultramar",
-          30
-        ],
-        [
-          "Azul-tiffany",
-          30
-        ],
-        [
-          "Azul-pavão",
-          30
-        ],
-        [
-          "Azul-safira",
-          30
-        ],
-        [
-          "Azul-prússia",
-          30
-        ],
-        [
-          "Azul-aço",
-          30
-        ],
-        [
-          "Azul-jeans",
-          30
-        ],
-        [
-          "Branco-neve",
-          30
-        ],
-        [
-          "Branco-gelo",
-          30
-        ],
-        [
-          "Branco-osso",
-          30
-        ],
-        [
-          "Camelo",
-          30
-        ],
-        [
-          "Cappuccino",
-          30
-        ],
-        [
-          "Cinza-chumbo",
-          60
-        ],
-        [
-          "Cinza-mescla",
-          60
-        ],
-        [
-          "Cor-de-pele",
-          60
-        ],
-        [
-          "Cor-de-telha",
-          60
-        ],
-        [
-          "Ferrugem",
-          60
-        ],
-        [
-          "Goiaba",
-          60
-        ],
-        [
-          "Lima",
-          60
-        ],
-        [
-          "Mogno",
-          60
-        ],
-        [
-          "Ônix",
-          60
-        ],
-        [
-          "Palha",
-          60
-        ],
-        [
-          "Platina",
-          60
-        ],
-        [
-          "Rosa-escuro",
-          60
-        ],
-        [
-          "Rosa-antigo",
-          60
-        ],
-        [
-          "Rosa-chá",
-          60
-        ],
-        [
-          "Rosa-seco",
-          60
-        ],
-        [
-          "Rosa-quartzo",
-          60
-        ],
-        [
-          "Roxo-escuro",
-          60
-        ],
-        [
-          "Roxo-claro",
-          60
-        ],
-        [
-          "Terra-de-siena",
-          60
-        ],
-        [
-          "Topázio",
-          60
-        ],
-        [
-          "Verde-floresta",
-          60
-        ],
-        [
-          "Verde-folha",
-          60
-        ],
-        [
-          "Verde-mar",
-          60
-        ],
-        [
-          "Verde-maçã",
-          60
-        ],
-        [
-          "Verde-bebê",
-          60
-        ],
-        [
-          "Verde-sálvia",
-          60
-        ],
-        [
-          "Vermelho-claro",
-          60
-        ],
-        [
-          "Vermelho-carmesim",
-          60
-        ],
-        [
-          "Vermelho-ferrari",
-          60
-        ],
-        [
-          "Carvão",
-          60
-        ],
-        [
-          "Antracite",
-          85
-        ],
-        [
-          "Ébano",
-          85
-        ],
-        [
-          "Azeviche",
-          85
-        ],
-        [
-          "Baunilha",
-          85
-        ],
-        [
-          "Uva",
-          85
-        ],
-        [
-          "Ameixa",
-          85
-        ],
-        [
-          "Bordeaux",
-          85
-        ],
-        [
-          "Laranja-queimado",
-          85
-        ],
-        [
-          "Tangerina",
-          85
-        ],
-        [
-          "Taupe",
-          85
-        ],
-        [
-          "Greige",
           85
         ],
         [
@@ -80998,123 +80406,27 @@
           85
         ],
         [
-          "Azul-bic",
+          "Carmesim",
           85
         ],
         [
-          "Azul-meia-noite",
+          "Bordô",
           85
         ],
         [
-          "Ardósia",
-          85
-        ],
-        [
-          "Cinza-rato",
-          85
-        ],
-        [
-          "Cinza-pombo",
-          85
-        ],
-        [
-          "Cinza-cimento",
-          85
-        ],
-        [
-          "Cromado",
-          85
-        ],
-        [
-          "Latão",
-          85
-        ],
-        [
-          "Camurça",
-          85
-        ],
-        [
-          "Havana",
-          85
-        ],
-        [
-          "Conhaque",
-          85
-        ],
-        [
-          "Avelã",
-          85
-        ],
-        [
-          "Cacau",
+          "Terracota",
           100
         ],
         [
-          "Mocca",
+          "Champagne",
           100
         ],
         [
-          "Tabaco",
+          "Nude",
           100
         ],
         [
-          "Rosa-flamingo",
-          100
-        ],
-        [
-          "Mauve",
-          100
-        ],
-        [
-          "Cerúleo",
-          100
-        ],
-        [
-          "Vermelhão",
-          100
-        ],
-        [
-          "Siena",
-          100
-        ],
-        [
-          "Branco-pérola",
-          100
-        ],
-        [
-          "Cromo",
-          100
-        ],
-        [
-          "Cinábrio",
-          100
-        ],
-        [
-          "Alabastro",
-          100
-        ],
-        [
-          "Borgonha",
-          100
-        ],
-        [
-          "Celadon",
-          100
-        ],
-        [
-          "Azul-índigo",
-          100
-        ],
-        [
-          "Fumê",
-          100
-        ],
-        [
-          "Azinhavre",
-          100
-        ],
-        [
-          "Malva",
+          "Petróleo",
           100
         ]
       ]
@@ -501759,19 +501071,19 @@
           10
         ],
         [
+          "K2",
+          30
+        ],
+        [
           "Kilimanjaro",
-          10
+          15
         ],
         [
           "Aconcágua",
-          15
+          30
         ],
         [
           "Mont Blanc",
-          15
-        ],
-        [
-          "Fuji",
           30
         ],
         [
@@ -501779,16 +501091,120 @@
           30
         ],
         [
+          "Fuji",
+          15
+        ],
+        [
+          "Elbrus",
+          60
+        ],
+        [
           "Denali",
           60
         ],
         [
           "Pico da Neblina",
-          85
+          30
         ],
         [
           "Pico da Bandeira",
-          100
+          30
+        ],
+        [
+          "Serra do Mar",
+          30
+        ],
+        [
+          "Serra da Mantiqueira",
+          30
+        ],
+        [
+          "Alpes",
+          15
+        ],
+        [
+          "Himalaia",
+          15
+        ],
+        [
+          "Andes",
+          15
+        ],
+        [
+          "Rochosas",
+          30
+        ],
+        [
+          "Apalaches",
+          60
+        ],
+        [
+          "Atlas",
+          60
+        ],
+        [
+          "Pirineus",
+          60
+        ],
+        [
+          "Cáucaso",
+          60
+        ],
+        [
+          "Urais",
+          60
+        ],
+        [
+          "Monte Roraima",
+          60
+        ],
+        [
+          "Pico das Agulhas Negras",
+          60
+        ],
+        [
+          "Pedra da Gávea",
+          30
+        ],
+        [
+          "Pão de Açúcar",
+          15
+        ],
+        [
+          "Corcovado",
+          15
+        ],
+        [
+          "Serra dos Órgãos",
+          60
+        ],
+        [
+          "Annapurna",
+          60
+        ],
+        [
+          "Makalu",
+          85
+        ],
+        [
+          "Lhotse",
+          85
+        ],
+        [
+          "Cho Oyu",
+          85
+        ],
+        [
+          "Nanga Parbat",
+          85
+        ],
+        [
+          "Manaslu",
+          85
+        ],
+        [
+          "Dhaulagiri",
+          85
         ]
       ]
     },
@@ -502267,11 +501683,11 @@
       "br": false,
       "r": [
         [
-          "Baleia",
+          "Tubarão",
           10
         ],
         [
-          "Tubarão",
+          "Baleia",
           10
         ],
         [
@@ -502287,36 +501703,144 @@
           15
         ],
         [
+          "Caranguejo",
+          15
+        ],
+        [
+          "Lagosta",
+          15
+        ],
+        [
+          "Camarão",
+          15
+        ],
+        [
+          "Sardinha",
+          15
+        ],
+        [
+          "Atum",
+          15
+        ],
+        [
+          "Salmão",
+          15
+        ],
+        [
+          "Bacalhau",
+          30
+        ],
+        [
           "Cavalo-marinho",
           30
         ],
         [
           "Estrela-do-mar",
+          15
+        ],
+        [
+          "Ouriço",
           30
         ],
         [
-          "Tartaruga marinha",
+          "Água-viva",
+          15
+        ],
+        [
+          "Coral",
+          30
+        ],
+        [
+          "Peixe-palhaço",
+          30
+        ],
+        [
+          "Peixe-boi",
+          30
+        ],
+        [
+          "Leão-marinho",
+          30
+        ],
+        [
+          "Foca",
+          30
+        ],
+        [
+          "Morsa",
+          60
+        ],
+        [
+          "Narval",
           60
         ],
         [
           "Orca",
+          15
+        ],
+        [
+          "Baleia-azul",
+          30
+        ],
+        [
+          "Baleia-jubarte",
+          30
+        ],
+        [
+          "Raia",
+          30
+        ],
+        [
+          "Moreia",
           60
         ],
         [
-          "Arraia",
-          85
+          "Enguia",
+          60
         ],
         [
-          "Peixe-palhaço",
-          85
+          "Linguado",
+          60
+        ],
+        [
+          "Robalo",
+          60
+        ],
+        [
+          "Dourado",
+          60
+        ],
+        [
+          "Piranha",
+          30
+        ],
+        [
+          "Pirarucu",
+          60
+        ],
+        [
+          "Tucunaré",
+          60
+        ],
+        [
+          "Lambari",
+          60
         ],
         [
           "Krill",
+          85
+        ],
+        [
+          "Náutilo",
+          85
+        ],
+        [
+          "Pepino-do-mar",
           100
         ],
         [
-          "Medusa",
-          100
+          "Anêmona",
+          60
         ]
       ]
     },
@@ -502344,26 +501868,110 @@
         ],
         [
           "Hamster",
-          30
+          15
         ],
         [
           "Coelho",
-          30
+          15
         ],
         [
           "Tartaruga",
-          60
+          30
         ],
         [
           "Porquinho-da-índia",
+          30
+        ],
+        [
+          "Periquito",
+          30
+        ],
+        [
+          "Canário",
+          30
+        ],
+        [
+          "Calopsita",
+          30
+        ],
+        [
+          "Papagaio",
+          30
+        ],
+        [
+          "Iguana",
+          60
+        ],
+        [
+          "Cobra",
+          60
+        ],
+        [
+          "Lagarto",
+          60
+        ],
+        [
+          "Chinchila",
           60
         ],
         [
           "Furão",
+          60
+        ],
+        [
+          "Cavalo",
+          15
+        ],
+        [
+          "Pônei",
+          30
+        ],
+        [
+          "Galinha",
+          30
+        ],
+        [
+          "Pato",
+          30
+        ],
+        [
+          "Ganso",
+          60
+        ],
+        [
+          "Ovelha",
+          60
+        ],
+        [
+          "Cabra",
+          60
+        ],
+        [
+          "Mini porco",
+          60
+        ],
+        [
+          "Aranha",
           85
         ],
         [
-          "Iguana",
+          "Escorpião",
+          85
+        ],
+        [
+          "Sapo",
+          60
+        ],
+        [
+          "Axolote",
+          85
+        ],
+        [
+          "Hermit crab",
+          100
+        ],
+        [
+          "Caranguejo-ermitão",
           100
         ]
       ]
@@ -502576,15 +502184,19 @@
         ],
         [
           "Inglês",
-          10
+          15
         ],
         [
           "Espanhol",
           15
         ],
         [
+          "Francês",
+          30
+        ],
+        [
           "Alemão",
-          15
+          30
         ],
         [
           "Italiano",
@@ -502595,16 +502207,84 @@
           30
         ],
         [
-          "Língua de sinais",
+          "Chinês",
+          30
+        ],
+        [
+          "Árabe",
           60
         ],
         [
-          "Tupi-Guarani",
+          "Coreano",
+          60
+        ],
+        [
+          "Russo",
+          60
+        ],
+        [
+          "Tupi",
+          30
+        ],
+        [
+          "Guarani",
+          60
+        ],
+        [
+          "Nheengatu",
+          60
+        ],
+        [
+          "Libras",
+          15
+        ],
+        [
+          "Yorubá",
           85
         ],
         [
-          "Iorubá",
-          100
+          "Kimbundu",
+          85
+        ],
+        [
+          "Kikongo",
+          85
+        ],
+        [
+          "Holandês",
+          60
+        ],
+        [
+          "Polonês",
+          60
+        ],
+        [
+          "Ucraniano",
+          60
+        ],
+        [
+          "Hebraico",
+          60
+        ],
+        [
+          "Grego",
+          60
+        ],
+        [
+          "Latim",
+          60
+        ],
+        [
+          "Esperanto",
+          85
+        ],
+        [
+          "Mandarim",
+          30
+        ],
+        [
+          "Cantonês",
+          60
         ]
       ]
     },
@@ -519000,50 +518680,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519068,50 +518808,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519136,50 +518936,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519204,50 +519064,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519272,50 +519192,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519340,50 +519320,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519408,50 +519448,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519476,50 +519576,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519544,50 +519704,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519612,50 +519832,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519680,50 +519960,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -519748,50 +520088,110 @@
         ],
         [
           "Verde",
-          15
+          10
         ],
         [
           "Preto",
-          15
+          10
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
-          30
+          15
         ],
         [
           "Laranja",
-          30
+          15
         ],
         [
           "Rosa",
-          30
+          15
         ],
         [
           "Marrom",
-          60
+          15
         ],
         [
           "Cinza",
-          60
+          15
         ],
         [
           "Dourado",
-          85
+          30
         ],
         [
           "Prateado",
-          85
+          30
         ],
         [
           "Bege",
-          100
+          30
         ],
         [
           "Turquesa",
+          30
+        ],
+        [
+          "Violeta",
+          30
+        ],
+        [
+          "Magenta",
+          60
+        ],
+        [
+          "Ciano",
+          60
+        ],
+        [
+          "Índigo",
+          60
+        ],
+        [
+          "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575296,7 +575696,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575312,11 +575712,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575328,30 +575728,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575384,7 +575824,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575400,11 +575840,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575416,30 +575856,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575472,7 +575952,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575488,11 +575968,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575504,30 +575984,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575560,7 +576080,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575576,11 +576096,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575592,30 +576112,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575648,7 +576208,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575664,11 +576224,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575680,30 +576240,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575736,7 +576336,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575752,11 +576352,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575768,30 +576368,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575824,7 +576464,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575840,11 +576480,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575856,30 +576496,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -575912,7 +576592,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -575928,11 +576608,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -575944,30 +576624,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576000,7 +576720,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576016,11 +576736,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576032,30 +576752,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576088,7 +576848,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576104,11 +576864,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576120,30 +576880,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576176,7 +576976,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576192,11 +576992,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576208,30 +577008,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576264,7 +577104,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576280,11 +577120,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576296,30 +577136,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576352,7 +577232,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576368,11 +577248,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576384,30 +577264,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576440,7 +577360,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576456,11 +577376,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576472,30 +577392,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576528,7 +577488,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576544,11 +577504,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576560,30 +577520,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576616,7 +577616,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576632,11 +577632,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576648,30 +577648,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576704,7 +577744,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576720,11 +577760,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576736,30 +577776,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576792,7 +577872,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576808,11 +577888,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576824,30 +577904,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576880,7 +578000,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576896,11 +578016,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -576912,30 +578032,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -576968,7 +578128,7 @@
         ],
         [
           "Branco",
-          15
+          10
         ],
         [
           "Roxo",
@@ -576984,11 +578144,11 @@
         ],
         [
           "Marrom",
-          30
+          15
         ],
         [
           "Cinza",
-          30
+          15
         ],
         [
           "Dourado",
@@ -577000,30 +578160,70 @@
         ],
         [
           "Bege",
-          60
+          30
         ],
         [
           "Turquesa",
-          60
+          30
         ],
         [
           "Violeta",
-          60
+          30
         ],
         [
           "Magenta",
-          85
+          60
         ],
         [
           "Ciano",
-          85
+          60
         ],
         [
           "Índigo",
-          100
+          60
         ],
         [
           "Coral",
+          60
+        ],
+        [
+          "Salmão",
+          60
+        ],
+        [
+          "Lavanda",
+          85
+        ],
+        [
+          "Mostarda",
+          85
+        ],
+        [
+          "Oliva",
+          85
+        ],
+        [
+          "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670052,11 +671252,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670064,14 +671264,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670160,11 +671380,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670172,14 +671392,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670268,11 +671508,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670280,14 +671520,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670376,11 +671636,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670388,14 +671648,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670484,11 +671764,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670496,14 +671776,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670592,11 +671892,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670604,14 +671904,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670700,11 +672020,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670712,14 +672032,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670808,11 +672148,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670820,14 +672160,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -670916,11 +672276,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -670928,14 +672288,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671024,11 +672404,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671036,14 +672416,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671132,11 +672532,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671144,14 +672544,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671240,11 +672660,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671252,14 +672672,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671348,11 +672788,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671360,14 +672800,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671456,11 +672916,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671468,14 +672928,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671564,11 +673044,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671576,14 +673056,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671672,11 +673172,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671684,14 +673184,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671780,11 +673300,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671792,14 +673312,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671888,11 +673428,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -671900,14 +673440,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -671996,11 +673556,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672008,14 +673568,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672104,11 +673684,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672116,14 +673696,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672212,11 +673812,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672224,14 +673824,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672320,11 +673940,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672332,14 +673952,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672428,11 +674068,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672440,14 +674080,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672536,11 +674196,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672548,14 +674208,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
@@ -672644,11 +674324,11 @@
         ],
         [
           "Coral",
-          85
+          60
         ],
         [
           "Salmão",
-          85
+          60
         ],
         [
           "Lavanda",
@@ -672656,14 +674336,34 @@
         ],
         [
           "Mostarda",
-          100
+          85
         ],
         [
           "Oliva",
-          100
+          85
         ],
         [
           "Carmesim",
+          85
+        ],
+        [
+          "Bordô",
+          85
+        ],
+        [
+          "Terracota",
+          100
+        ],
+        [
+          "Champagne",
+          100
+        ],
+        [
+          "Nude",
+          100
+        ],
+        [
+          "Petróleo",
           100
         ]
       ]
