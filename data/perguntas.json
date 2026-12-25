@@ -460234,27 +460234,16 @@
       "br": false,
       "r": [
         [
-          "Siamês",
-          10
-        ],
-        [
           "Persa",
-          10
-        ],
-        [
-          "Angorá",
-          10
-        ],
-        [
-          "Maine Coon",
           15
         ],
         [
-          "Sphynx",
-          10,
-          [
-            "Gato sem pelo"
-          ]
+          "Siamês",
+          15
+        ],
+        [
+          "Maine Coon",
+          30
         ],
         [
           "Ragdoll",
@@ -460262,32 +460251,15 @@
         ],
         [
           "Bengal",
-          30,
-          [
-            "Bengala"
-          ]
+          30
         ],
         [
-          "Siberiano",
-          30
+          "Sphynx",
+          60
         ],
         [
           "British Shorthair",
-          30,
-          [
-            "Pelo curto britânico"
-          ]
-        ],
-        [
-          "Himalaio",
           30
-        ],
-        [
-          "Azul russo",
-          30,
-          [
-            "Russian Blue"
-          ]
         ],
         [
           "Scottish Fold",
@@ -460298,27 +460270,11 @@
           60
         ],
         [
-          "Birmanês",
-          60,
-          [
-            "Sagrado da Birmânia",
-            "Birman",
-            "Sagrado de Birmânia"
-          ]
+          "Angorá",
+          30
         ],
         [
-          "Munchkin",
-          60
-        ],
-        [
-          "Exótico",
-          60,
-          [
-            "Exotic Shorthair"
-          ]
-        ],
-        [
-          "Savannah",
+          "Siberiano",
           60
         ],
         [
@@ -460326,72 +460282,12 @@
           60
         ],
         [
-          "Burmese",
-          85
+          "Exótico",
+          60
         ],
         [
-          "Bombaim",
-          85
-        ],
-        [
-          "Devon Rex",
-          85
-        ],
-        [
-          "American Shorthair",
-          85,
-          [
-            "Americano de pelo curto"
-          ]
-        ],
-        [
-          "Mau egípcio",
-          85,
-          [
-            "Egyptian Mau"
-          ]
-        ],
-        [
-          "Angorá turco",
-          85,
-          [
-            "Turkish Angora"
-          ]
-        ],
-        [
-          "Persa chinchila",
-          85,
-          [
-            "Chinchila"
-          ]
-        ],
-        [
-          "Chartreux",
-          85
-        ],
-        [
-          "Cornish Rex",
-          85
-        ],
-        [
-          "Oriental",
-          85
-        ],
-        [
-          "Manx",
-          85
-        ],
-        [
-          "Bobtail japonês",
-          85
-        ],
-        [
-          "Van turco",
-          85
-        ],
-        [
-          "Ocicat",
-          85
+          "Burmês",
+          60
         ],
         [
           "Tonquinês",
@@ -460402,246 +460298,40 @@
           85
         ],
         [
-          "Selkirk Rex",
+          "Chartreux",
           85
         ],
         [
-          "Ragamuffin",
+          "Cornish Rex",
           85
         ],
         [
-          "American Curl",
+          "Devon Rex",
           85
         ],
         [
-          "American Bobtail",
-          85,
-          [
-            "Bobtail americano"
-          ]
-        ],
-        [
-          "Balinês",
-          85,
-          [
-            "Balinese"
-          ]
-        ],
-        [
-          "Pixie-bob",
+          "Manx",
           85
         ],
         [
-          "Snowshoe",
+          "Van Turco",
           85
         ],
         [
-          "Tiffany",
-          85,
-          [
-            "Chantilly-Tiffany",
-            "Chantilly"
-          ]
+          "SRD",
+          10
         ],
         [
-          "Colorpoint Shorthair",
-          85,
-          [
-            "Colorpoint"
-          ]
+          "Vira-lata",
+          10
         ],
         [
-          "British Longhair",
-          85,
-          [
-            "Britânico de pelo longo"
-          ]
+          "Gato de rua",
+          15
         ],
         [
-          "Neva Masquerade",
-          85,
-          [
-            "Neva"
-          ]
-        ],
-        [
-          "Scottish Straight",
-          85
-        ],
-        [
-          "Korat",
-          100
-        ],
-        [
-          "Toyger",
-          85
-        ],
-        [
-          "Singapura",
-          85
-        ],
-        [
-          "Lykoi",
-          85
-        ],
-        [
-          "Laperm",
-          85
-        ],
-        [
-          "Chausie",
-          85
-        ],
-        [
-          "Cymric",
-          85
-        ],
-        [
-          "Donskoy",
-          85,
-          [
-            "Don Sphynx"
-          ]
-        ],
-        [
-          "Elf",
-          85
-        ],
-        [
-          "Highlander",
-          85
-        ],
-        [
-          "Javanês",
-          85,
-          [
-            "Javanese"
-          ]
-        ],
-        [
-          "Khao Manee",
-          85
-        ],
-        [
-          "Bobtail das Curilas",
-          85,
-          [
-            "Kurilian Bobtail"
-          ]
-        ],
-        [
-          "Nebelung",
-          85
-        ],
-        [
-          "Peterbald",
-          85
-        ],
-        [
-          "Sokoke",
-          85
-        ],
-        [
-          "Burmilla",
-          85
-        ],
-        [
-          "Australian Mist",
-          85
-        ],
-        [
-          "Bambino",
-          85
-        ],
-        [
-          "Dwelf",
-          85
-        ],
-        [
-          "Minskin",
-          85
-        ],
-        [
-          "Napoleon",
-          85,
-          [
-            "Napoleão"
-          ]
-        ],
-        [
-          "Serengeti",
-          85
-        ],
-        [
-          "Rex alemão",
-          85,
-          [
-            "German Rex"
-          ]
-        ],
-        [
-          "Rex de Cornualha",
-          85
-        ],
-        [
-          "Rex de Devon",
-          85
-        ],
-        [
-          "Highland Fold",
-          85,
-          [
-            "Scottish Fold Longhair"
-          ]
-        ],
-        [
-          "Skookum",
-          85
-        ],
-        [
-          "Levkoy ucraniano",
-          85,
-          [
-            "Ukrainian Levkoy"
-          ]
-        ],
-        [
-          "Ural Rex",
-          85
-        ],
-        [
-          "Mekong Bobtail",
-          85
-        ],
-        [
-          "Aphrodite",
-          85
-        ],
-        [
-          "Arabian Mau",
-          85,
-          [
-            "Mau arábico"
-          ]
-        ],
-        [
-          "Sam Sawet",
-          85
-        ],
-        [
-          "Suphalak",
-          85
-        ],
-        [
-          "Asian",
-          85,
-          [
-            "Malayan"
-          ]
-        ],
-        [
-          "York Chocolate",
-          85
+          "Gato doméstico",
+          10
         ]
       ]
     },
@@ -586933,27 +586623,19 @@
         ],
         [
           "IFIX",
+          15
+        ],
+        [
+          "IDIV",
           30
         ],
         [
           "SMLL",
-          60
+          30
         ],
         [
-          "IDIV",
-          60
-        ],
-        [
-          "IMOB",
-          60
-        ],
-        [
-          "ICON",
-          85
-        ],
-        [
-          "ISEE",
-          85
+          "IBRX",
+          30
         ],
         [
           "IBRX-50",
@@ -586964,8 +586646,56 @@
           30
         ],
         [
-          "MLCX",
-          85
+          "IMOB",
+          60
+        ],
+        [
+          "ICON",
+          60
+        ],
+        [
+          "INDX",
+          60
+        ],
+        [
+          "UTIL",
+          60
+        ],
+        [
+          "IGCT",
+          60
+        ],
+        [
+          "IGC",
+          60
+        ],
+        [
+          "ITAG",
+          60
+        ],
+        [
+          "IBOV",
+          10
+        ],
+        [
+          "Bovespa",
+          15
+        ],
+        [
+          "S&P 500",
+          30
+        ],
+        [
+          "Nasdaq",
+          30
+        ],
+        [
+          "Dow Jones",
+          30
+        ],
+        [
+          "Ibovespa Futuro",
+          60
         ]
       ]
     },
@@ -586989,15 +586719,15 @@
         ],
         [
           "Bradesco",
-          15
-        ],
-        [
-          "Ambev",
-          15
+          10
         ],
         [
           "Banco do Brasil",
-          15
+          10
+        ],
+        [
+          "Ambev",
+          10
         ],
         [
           "Weg",
@@ -587005,63 +586735,7 @@
         ],
         [
           "Magazine Luiza",
-          30
-        ],
-        [
-          "Localiza",
-          30
-        ],
-        [
-          "Suzano",
-          30
-        ],
-        [
-          "JBS",
-          30
-        ],
-        [
-          "Embraer",
-          30
-        ],
-        [
-          "Natura",
-          30
-        ],
-        [
-          "Gerdau",
-          30
-        ],
-        [
-          "CSN",
-          30
-        ],
-        [
-          "Usiminas",
-          60
-        ],
-        [
-          "Raízen",
-          30
-        ],
-        [
-          "Hapvida",
-          60
-        ],
-        [
-          "Totvs",
-          60
-        ],
-        [
-          "Hypera",
-          60
-        ],
-        [
-          "Sabesp",
-          30
-        ],
-        [
-          "Eletrobras",
-          30
+          15
         ],
         [
           "B3",
@@ -587069,71 +586743,87 @@
         ],
         [
           "Itaúsa",
-          30
+          15
         ],
         [
           "BTG Pactual",
+          15
+        ],
+        [
+          "Embraer",
+          15
+        ],
+        [
+          "Suzano",
+          15
+        ],
+        [
+          "Localiza",
+          15
+        ],
+        [
+          "JBS",
+          15
+        ],
+        [
+          "Sabesp",
+          15
+        ],
+        [
+          "Eletrobras",
+          15
+        ],
+        [
+          "Gerdau",
+          15
+        ],
+        [
+          "Natura",
+          15
+        ],
+        [
+          "Raia Drogasil",
+          30
+        ],
+        [
+          "Ultrapar",
+          30
+        ],
+        [
+          "Vibra",
           30
         ],
         [
           "Equatorial",
-          60
-        ],
-        [
-          "Vibra",
-          60
-        ],
-        [
-          "Ultrapar",
-          60
-        ],
-        [
-          "Raia Drogasil",
-          60
+          30
         ],
         [
           "Cemig",
-          60
+          30
         ],
         [
           "Copel",
-          60
+          30
         ],
         [
           "Eneva",
-          60
+          30
         ],
         [
           "Rede D'Or",
-          60
+          30
         ],
         [
           "Rumo",
-          60
+          30
         ],
         [
           "Klabin",
-          60
-        ],
-        [
-          "Minerva",
-          60
-        ],
-        [
-          "Marfrig",
-          60
+          30
         ],
         [
           "BRF",
           30
-        ],
-        [
-          "Cogna",
-          60
-        ],
-        [
-          "Yduqs",
-          60
         ],
         [
           "Lojas Renner",
@@ -587141,215 +586831,103 @@
         ],
         [
           "Assaí",
-          60
-        ],
-        [
-          "Carrefour",
-          60
-        ],
-        [
-          "Pão de Açúcar",
-          60
+          30
         ],
         [
           "Multiplan",
-          60
+          30
+        ],
+        [
+          "Cyrela",
+          30
+        ],
+        [
+          "MRV",
+          30
+        ],
+        [
+          "Porto Seguro",
+          30
+        ],
+        [
+          "BB Seguridade",
+          30
+        ],
+        [
+          "Cogna",
+          30
+        ],
+        [
+          "Yduqs",
+          30
+        ],
+        [
+          "Pão de Açúcar",
+          30
+        ],
+        [
+          "Carrefour",
+          30
         ],
         [
           "Iguatemi",
           60
         ],
         [
-          "Cyrela",
-          60
-        ],
-        [
-          "MRV",
-          60
-        ],
-        [
           "Even",
-          85
+          60
         ],
         [
           "EZTec",
-          85
+          60
         ],
         [
           "Tenda",
-          85
+          60
         ],
         [
           "Direcional",
-          85
-        ],
-        [
-          "Porto Seguro",
           60
-        ],
-        [
-          "SulAmérica",
-          60
-        ],
-        [
-          "BB Seguridade",
-          60
-        ],
-        [
-          "Cielo",
-          85
-        ],
-        [
-          "PagSeguro",
-          60
-        ],
-        [
-          "Stone",
-          60
-        ],
-        [
-          "Nubank",
-          30
-        ],
-        [
-          "Inter",
-          60
-        ],
-        [
-          "XP",
-          30
-        ],
-        [
-          "Banco Pan",
-          85
-        ],
-        [
-          "Banrisul",
-          85
-        ],
-        [
-          "Banestes",
-          85
-        ],
-        [
-          "BRB",
-          85
-        ],
-        [
-          "Banco Mercantil",
-          85
-        ],
-        [
-          "PetroRio",
-          30
-        ],
-        [
-          "3R Petroleum",
-          60
-        ],
-        [
-          "Prio",
-          30
-        ],
-        [
-          "Cosan",
-          30
-        ],
-        [
-          "Hidrovias",
-          85
         ],
         [
           "Alpargatas",
-          60
+          30
         ],
         [
           "Grendene",
-          60
+          30
         ],
         [
           "Arezzo",
-          60
+          30
         ],
         [
           "Vivara",
-          60
-        ],
-        [
-          "Track & Field",
-          85
-        ],
-        [
-          "Lojas Americanas",
-          60
-        ],
-        [
-          "Via",
-          60
-        ],
-        [
-          "Casas Bahia",
-          60
-        ],
-        [
-          "C&A",
-          60
-        ],
-        [
-          "Riachuelo",
-          60
-        ],
-        [
-          "Marisa",
-          85
+          30
         ],
         [
           "Smart Fit",
-          60
+          30
         ],
         [
-          "Gympass",
-          85
-        ],
-        [
-          "Wellhub",
-          85
-        ],
-        [
-          "Linx",
-          85
-        ],
-        [
-          "Sinqia",
-          85
-        ],
-        [
-          "Wiz",
-          85
-        ],
-        [
-          "Qualicorp",
-          85
-        ],
-        [
-          "NotreDame Intermédica",
-          60
-        ],
-        [
-          "Oncoclínicas",
-          85
+          "Totvs",
+          30
         ],
         [
           "Fleury",
-          60
+          30
         ],
         [
           "Dasa",
-          60
+          30
         ],
         [
-          "Alliar",
-          85
+          "Hapvida",
+          30
+        ],
+        [
+          "NotreDame",
+          60
         ],
         [
           "Sanepar",
@@ -587364,20 +586942,8 @@
           60
         ],
         [
-          "Gasmig",
-          85
-        ],
-        [
-          "Compass",
-          60
-        ],
-        [
           "Energisa",
           60
-        ],
-        [
-          "Light",
-          85
         ],
         [
           "Neoenergia",
@@ -587392,27 +586958,107 @@
           60
         ],
         [
-          "Auren",
+          "CSN",
+          30
+        ],
+        [
+          "Usiminas",
           60
         ],
         [
-          "Omega",
-          85
-        ],
-        [
-          "CSN Mineração",
+          "Minerva",
           60
         ],
         [
-          "Aço Verde do Brasil",
+          "Marfrig",
+          60
+        ],
+        [
+          "PetroRio",
+          30
+        ],
+        [
+          "Prio",
+          30
+        ],
+        [
+          "Cosan",
+          30
+        ],
+        [
+          "Raízen",
+          30
+        ],
+        [
+          "Nubank",
+          15
+        ],
+        [
+          "Inter",
+          30
+        ],
+        [
+          "XP",
+          15
+        ],
+        [
+          "Stone",
+          30
+        ],
+        [
+          "PagSeguro",
+          60
+        ],
+        [
+          "C6 Bank",
+          60
+        ],
+        [
+          "Banco Pan",
+          60
+        ],
+        [
+          "Safra",
+          60
+        ],
+        [
+          "Santander",
+          15
+        ],
+        [
+          "Banrisul",
+          60
+        ],
+        [
+          "Hypera",
+          60
+        ],
+        [
+          "Oncoclínicas",
+          60
+        ],
+        [
+          "Qualicorp",
+          60
+        ],
+        [
+          "Wiz",
           85
         ],
         [
-          "Ferbasa",
+          "Linx",
           85
         ],
         [
-          "Irani",
+          "Sinqia",
+          85
+        ],
+        [
+          "Alliar",
+          85
+        ],
+        [
+          "Hidrovias",
           85
         ],
         [
@@ -587420,12 +587066,56 @@
           85
         ],
         [
-          "Santander",
-          30
+          "Irani",
+          85
         ],
         [
-          "BTG",
-          30
+          "Ferbasa",
+          85
+        ],
+        [
+          "Omega Energia",
+          85
+        ],
+        [
+          "Auren",
+          60
+        ],
+        [
+          "Light",
+          85
+        ],
+        [
+          "Gasmig",
+          85
+        ],
+        [
+          "Track & Field",
+          85
+        ],
+        [
+          "Marisa",
+          85
+        ],
+        [
+          "Casas Bahia",
+          60
+        ],
+        [
+          "Via",
+          60
+        ],
+        [
+          "Lojas Americanas",
+          60
+        ],
+        [
+          "Riachuelo",
+          60
+        ],
+        [
+          "C&A",
+          60
         ]
       ]
     },
@@ -587440,15 +587130,19 @@
           10
         ],
         [
-          "Fundos Imobiliários",
-          15
-        ],
-        [
           "Tesouro Direto",
           15
         ],
         [
           "CDB",
+          15
+        ],
+        [
+          "Poupança",
+          10
+        ],
+        [
+          "Fundos Imobiliários",
           15
         ],
         [
@@ -587458,10 +587152,6 @@
         [
           "LCA",
           30
-        ],
-        [
-          "Poupança",
-          10
         ],
         [
           "Fundos de Investimento",
@@ -587504,10 +587194,6 @@
           30
         ],
         [
-          "Criptomoedas",
-          30
-        ],
-        [
           "Bitcoin",
           15
         ],
@@ -587516,15 +587202,7 @@
           30
         ],
         [
-          "Ações Americanas",
-          30
-        ],
-        [
-          "Fundos Multimercado",
-          30
-        ],
-        [
-          "Fundos de Ações",
+          "Criptomoedas",
           30
         ],
         [
@@ -587544,16 +587222,48 @@
           60
         ],
         [
-          "Swaps",
-          85
-        ],
-        [
           "Derivativos",
           60
         ],
         [
           "Private Equity",
           85
+        ],
+        [
+          "Fundos Multimercado",
+          30
+        ],
+        [
+          "Fundos de Ações",
+          30
+        ],
+        [
+          "Ações Americanas",
+          30
+        ],
+        [
+          "BDRs",
+          60
+        ],
+        [
+          "Fundos Cambiais",
+          85
+        ],
+        [
+          "Letra de Câmbio",
+          85
+        ],
+        [
+          "RDB",
+          85
+        ],
+        [
+          "LIG",
+          85
+        ],
+        [
+          "Debênture Incentivada",
+          60
         ]
       ]
     },
@@ -587968,12 +587678,52 @@
           10
         ],
         [
-          "Dilma Rousseff",
-          10
+          "Dilma",
+          15
         ],
         [
-          "Fernando Henrique Cardoso",
+          "Temer",
+          30
+        ],
+        [
+          "FHC",
           15
+        ],
+        [
+          "Collor",
+          30
+        ],
+        [
+          "Itamar",
+          60
+        ],
+        [
+          "Sarney",
+          30
+        ],
+        [
+          "Geisel",
+          60
+        ],
+        [
+          "Médici",
+          60
+        ],
+        [
+          "Costa e Silva",
+          60
+        ],
+        [
+          "Castelo Branco",
+          60
+        ],
+        [
+          "Jango",
+          60
+        ],
+        [
+          "JK",
+          30
         ],
         [
           "Getúlio Vargas",
@@ -587981,43 +587731,47 @@
         ],
         [
           "Juscelino Kubitschek",
+          30
+        ],
+        [
+          "Fernando Henrique Cardoso",
           15
         ],
         [
-          "Tancredo Neves",
+          "Michel Temer",
+          30
+        ],
+        [
+          "Jair Bolsonaro",
+          10
+        ],
+        [
+          "Luiz Inácio Lula da Silva",
+          10
+        ],
+        [
+          "Dilma Rousseff",
+          15
+        ],
+        [
+          "Fernando Collor",
           30
         ],
         [
           "Itamar Franco",
-          30
+          60
         ],
         [
           "José Sarney",
           30
         ],
         [
-          "Fernando Collor",
-          15
-        ],
-        [
-          "Michel Temer",
-          15
-        ],
-        [
-          "João Goulart",
+          "Ernesto Geisel",
           60
         ],
         [
-          "Jânio Quadros",
+          "Emílio Garrastazu Médici",
           60
-        ],
-        [
-          "Eurico Gaspar Dutra",
-          85
-        ],
-        [
-          "Café Filho",
-          100
         ]
       ]
     },
@@ -588382,6 +588136,14 @@
         [
           "Pampa",
           60
+        ],
+        [
+          "Amazonia",
+          10
+        ],
+        [
+          "Mata Atlantica",
+          15
         ]
       ]
     },
@@ -588397,7 +588159,7 @@
         ],
         [
           "IPCA",
-          15
+          10
         ],
         [
           "CDI",
@@ -588405,23 +588167,67 @@
         ],
         [
           "IGP-M",
-          60
+          30
         ],
         [
           "INPC",
-          60
+          30
         ],
         [
-          "TR",
-          85
+          "Taxa de Câmbio",
+          15
+        ],
+        [
+          "Dólar",
+          10
+        ],
+        [
+          "Euro",
+          15
+        ],
+        [
+          "Ibovespa",
+          15
         ],
         [
           "PIB",
-          10
+          15
         ],
         [
-          "Inflação",
-          10
+          "Taxa de Desemprego",
+          30
+        ],
+        [
+          "IGPM",
+          30
+        ],
+        [
+          "INCC",
+          60
+        ],
+        [
+          "IPCA-15",
+          60
+        ],
+        [
+          "IGP-DI",
+          60
+        ],
+        [
+          "Taxa Básica de Juros",
+          15
+        ],
+        [
+          "Meta de Inflação",
+          30
+        ],
+        [
+          "Copom",
+          30
+        ],
+        [
+          "Focus",
+          60
         ]
       ]
     },
@@ -588472,6 +588278,10 @@
           60
         ],
         [
+          "Safra",
+          30
+        ],
+        [
           "Banrisul",
           60
         ],
@@ -588500,10 +588310,6 @@
           60
         ],
         [
-          "Pine",
-          85
-        ],
-        [
           "Banco Original",
           60
         ],
@@ -588512,12 +588318,16 @@
           60
         ],
         [
-          "Safra",
-          30
-        ],
-        [
           "Votorantim",
           60
+        ],
+        [
+          "Banco BMG",
+          60
+        ],
+        [
+          "Pine",
+          85
         ],
         [
           "Banco Fibra",
@@ -588528,16 +588338,40 @@
           85
         ],
         [
-          "Banco BMG",
-          60
-        ],
-        [
           "Banco Cetelem",
           85
         ],
         [
-          "Banco Itaú BBA",
+          "Itaú BBA",
           60
+        ],
+        [
+          "Bradesco BBI",
+          60
+        ],
+        [
+          "Banco do Nordeste",
+          85
+        ],
+        [
+          "Caixa Econômica",
+          15
+        ],
+        [
+          "Bancoob",
+          85
+        ],
+        [
+          "Sicredi",
+          60
+        ],
+        [
+          "Sicoob",
+          60
+        ],
+        [
+          "Unicred",
+          85
         ]
       ]
     },
@@ -588940,6 +588774,14 @@
       "br": false,
       "r": [
         [
+          "Mercúrio",
+          15
+        ],
+        [
+          "Vênus",
+          15
+        ],
+        [
           "Terra",
           10
         ],
@@ -588949,18 +588791,10 @@
         ],
         [
           "Júpiter",
-          10
+          15
         ],
         [
           "Saturno",
-          10
-        ],
-        [
-          "Vênus",
-          10
-        ],
-        [
-          "Mercúrio",
           15
         ],
         [
@@ -588973,7 +588807,19 @@
         ],
         [
           "Plutão",
-          30
+          60
+        ],
+        [
+          "Mercurio",
+          15
+        ],
+        [
+          "Venus",
+          15
+        ],
+        [
+          "Jupiter",
+          15
         ]
       ]
     }
