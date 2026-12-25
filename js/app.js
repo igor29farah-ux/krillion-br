@@ -168,13 +168,16 @@
       if (salvo) { itens = salvo.itens; rodada = itens.map((i) => BASE.find((p) => p.id === i.id)); return telaFim(); }
       rodada = rodadaDoDia(BASE, nDia);
     } else {
-      // modo livre: evita as perguntas de hoje e as que este aparelho já viu recentemente
+      // modo livre: aplica filtro de categorias se houver
+      const sel = window.getCategoriasSelecionadas && window.getCategoriasSelecionadas();
+      const pool = sel ? BASE.filter(p => sel.includes(p.cat)) : BASE;
+      if (pool.length < 7) { alert("Selecione mais categorias (precisa de pelo menos 7 perguntas)."); return; }
       const vistas = store.get("kbr-vistas") || [];
       const evitar = new Set([...rodadaDoDia(BASE, nDia).map((p) => p.id), ...vistas]);
       const rec = new Map();
       vistas.slice(-35).forEach((id, i, a) => rec.set(familia(id), 1 + i / a.length));
-      rodada = montarRodada(BASE, Math.random, evitar, rec) || montarRodada(BASE, Math.random, new Set(vistas.slice(-60)), rec)
-        || montarRodada(BASE, Math.random, new Set());
+      rodada = montarRodada(pool, Math.random, evitar, rec) || montarRodada(pool, Math.random, new Set(vistas.slice(-60)), rec)
+        || montarRodada(pool, Math.random, new Set());
     }
     proxima();
   }
@@ -610,6 +613,19 @@
   async function carregar() {
     const res = await fetch("data/perguntas.json");
     BASE = (await res.json()).perguntas;
+    // Categorias
+    const cats = [...new Set(BASE.map(p => p.cat))].sort();
+    const temasEl = document.getElementById("temas-lista");
+    if (temasEl) {
+      temasEl.innerHTML = cats.map(c => `<label><input type="checkbox" value="${c}" checked> ${c}</label>`).join("");
+      document.getElementById("temas-todas").onclick = () => temasEl.querySelectorAll("input").forEach(i => i.checked = true);
+      document.getElementById("temas-nenhuma").onclick = () => temasEl.querySelectorAll("input").forEach(i => i.checked = false);
+    }
+    window.getCategoriasSelecionadas = () => {
+      if (!temasEl) return null;
+      const sel = [...temasEl.querySelectorAll("input:checked")].map(i => i.value);
+      return sel.length === cats.length ? null : sel; // null = todas
+    };
     const hoje = hojeBR();
     nDia = Math.max(0, diasEntre(LANCAMENTO, hoje));
     chaveDia = "kbr-diario-" + hoje;

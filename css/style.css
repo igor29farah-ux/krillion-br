@@ -605,3 +605,12 @@ button.pri::after,button.sec::after{content:"";position:absolute;top:0;bottom:0;
 .mp-final .rods{display:flex;gap:2px}.mp-final .rods span{width:16px;height:16px;display:inline-flex}.mp-final .rods svg{width:100%;height:100%}
 .mp-final .rods .vazio{border-radius:50%;border:1.5px dashed var(--trilho)}
 @media (max-width:420px){.mp-tab{font-size:13px}.mp-tab .nome{max-width:78px}.mp-final .rods span{width:13px;height:13px}}
+
+/* Seletor de temas */
+.temas { margin: 12px 0 8px; }
+.temas summary { cursor: pointer; font-weight: 700; }
+.temas-lista { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; max-height: 180px; overflow-y: auto; }
+.temas-lista label { display: flex; align-items: center; gap: 4px; background: #fff7e6; border: 1px solid #c99858; border-radius: 999px; padding: 4px 10px; font-size: 13px; cursor: pointer; }
+.temas-lista label:has(input:checked) { background: #ffd45c; border-color: #b07f00; }
+.temas-acoes { display: flex; gap: 8px; }
+.temas-acoes .mini { padding: 4px 12px; font-size: 13px; border-radius: 999px; border: 1px solid #c99858; background: #fff; cursor: pointer; }
