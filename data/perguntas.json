@@ -1270,75 +1270,67 @@
           10
         ],
         [
-          "Piano",
+          "Guitarra",
           10
         ],
         [
-          "Guitarra",
-          10,
-          [
-            "Guitarra elétrica"
-          ]
+          "Piano",
+          10
         ],
         [
           "Bateria",
           10
         ],
         [
+          "Baixo",
+          15
+        ],
+        [
           "Violino",
-          10
-        ],
-        [
-          "Teclado",
-          10
-        ],
-        [
-          "Sanfona",
-          10,
-          [
-            "Acordeão",
-            "Acordeom",
-            "Gaita-ponto"
-          ]
+          15
         ],
         [
           "Flauta",
-          10,
-          [
-            "Flauta doce",
-            "Flauta transversal"
-          ]
+          15
         ],
         [
           "Saxofone",
-          30,
-          [
-            "Sax"
-          ]
+          15
         ],
         [
-          "Baixo",
-          30,
-          [
-            "Contrabaixo",
-            "Baixo elétrico",
-            "Baixo acústico",
-            "Baixo acústico de orquestra"
-          ]
+          "Trompete",
+          15
+        ],
+        [
+          "Trombone",
+          30
+        ],
+        [
+          "Clarinete",
+          30
+        ],
+        [
+          "Oboé",
+          60
         ],
         [
           "Harpa",
           30
         ],
         [
-          "Viola",
-          30,
-          [
-            "Viola de arco"
-          ]
+          "Violoncelo",
+          30
         ],
         [
-          "Trompete",
+          "Contrabaixo",
+          30
+        ],
+        [
+          "Teclado",
+          10
+        ],
+        [
+          "Sintetizador",
           30
         ],
         [
@@ -1347,165 +1339,22 @@
         ],
         [
           "Pandeiro",
+          15
+        ],
+        [
+          "Tamborim",
           30
-        ],
-        [
-          "Violoncelo",
-          30,
-          [
-            "Cello"
-          ]
-        ],
-        [
-          "Ukulele",
-          30,
-          [
-            "Uquelele"
-          ]
-        ],
-        [
-          "Triângulo",
-          30
-        ],
-        [
-          "Zabumba",
-          30
-        ],
-        [
-          "Gaita",
-          60,
-          [
-            "Harmônica"
-          ]
-        ],
-        [
-          "Tambor",
-          60
-        ],
-        [
-          "Berimbau",
-          60
-        ],
-        [
-          "Órgão",
-          60
-        ],
-        [
-          "Oboé",
-          60
-        ],
-        [
-          "Sintetizador",
-          60
-        ],
-        [
-          "Teremim",
-          100,
-          [
-            "Theremin"
-          ]
-        ],
-        [
-          "Clarinete",
-          60
-        ],
-        [
-          "Trombone",
-          60
-        ],
-        [
-          "Bumbo",
-          60
-        ],
-        [
-          "Reco-reco",
-          60,
-          [
-            "Reque-reque"
-          ]
-        ],
-        [
-          "Chocalho",
-          60
-        ],
-        [
-          "Maracas",
-          60,
-          [
-            "Maraca"
-          ]
-        ],
-        [
-          "Conga",
-          60,
-          [
-            "Congas"
-          ]
-        ],
-        [
-          "Sino",
-          60
-        ],
-        [
-          "Piano de cauda",
-          60,
-          [
-            "Piano de armário"
-          ]
-        ],
-        [
-          "Tuba",
-          60
-        ],
-        [
-          "Xilofone",
-          60
-        ],
-        [
-          "Banjo",
-          60
-        ],
-        [
-          "Rabeca",
-          60
-        ],
-        [
-          "Vibrafone",
-          60
-        ],
-        [
-          "Tantã",
-          60
-        ],
-        [
-          "Repinique",
-          60,
-          [
-            "Repique"
-          ]
-        ],
-        [
-          "Timbal",
-          60
-        ],
-        [
-          "Cajón",
-          60
-        ],
-        [
-          "Berrante",
-          60
-        ],
-        [
-          "Fagote",
-          60
         ],
         [
           "Surdo",
-          60
+          30
         ],
         [
-          "Atabaque",
+          "Caixa",
+          15
+        ],
+        [
+          "Reco-reco",
           60
         ],
         [
@@ -1513,670 +1362,31 @@
           60
         ],
         [
-          "Viola caipira",
-          60,
-          [
-            "Viola de dez cordas"
-          ]
+          "Berimbau",
+          30
         ],
         [
-          "Cravo",
-          60
+          "Acordeão",
+          15
         ],
         [
-          "Pífano",
-          60,
-          [
-            "Pífaro",
-            "Pife"
-          ]
+          "Sanfona",
+          15
         ],
         [
-          "Ocarina",
-          60
+          "Gaita",
+          30
         ],
         [
-          "Didjeridu",
-          85,
-          [
-            "Didgeridoo"
-          ]
-        ],
-        [
-          "Glockenspiel",
-          85,
-          [
-            "Carrilhão de teclas"
-          ]
-        ],
-        [
-          "Viola da gamba",
-          85,
-          [
-            "Viola de gamba"
-          ]
+          "Ukulele",
+          30
         ],
         [
           "Bandolim",
-          85
-        ],
-        [
-          "Cuíca",
-          85
-        ],
-        [
-          "Gaita de foles",
-          85
-        ],
-        [
-          "Flautim",
-          85,
-          [
-            "Piccolo"
-          ]
-        ],
-        [
-          "Saxofone alto",
-          85
-        ],
-        [
-          "Saxofone tenor",
-          85
-        ],
-        [
-          "Corneta",
-          85
-        ],
-        [
-          "Tímpano",
-          85
-        ],
-        [
-          "Caixa",
-          85,
-          [
-            "Caixa clara"
-          ]
-        ],
-        [
-          "Gongo",
-          85,
-          [
-            "Gongue",
-            "Ganzá"
-          ]
-        ],
-        [
-          "Caxixi",
-          85
-        ],
-        [
-          "Rebolo",
-          85
-        ],
-        [
-          "Tan-tan",
-          85
-        ],
-        [
-          "Djembê",
-          85
-        ],
-        [
-          "Charango",
-          85
-        ],
-        [
-          "Guitarra portuguesa",
-          85
-        ],
-        [
-          "Violão de sete cordas",
-          85,
-          [
-            "Violão 7 cordas"
-          ]
-        ],
-        [
-          "Lira",
-          85
-        ],
-        [
-          "Harpa paraguaia",
-          85
-        ],
-        [
-          "Koto",
-          85
-        ],
-        [
-          "Balalaica",
-          85
-        ],
-        [
-          "Bandoneon",
-          85
-        ],
-        [
-          "Flauta de pã",
-          85,
-          [
-            "Flauta de Pan"
-          ]
-        ],
-        [
-          "Órgão de tubos",
-          85
-        ],
-        [
-          "Piano elétrico",
-          85
-        ],
-        [
-          "Bateria eletrônica",
-          85,
-          [
-            "Drum machine",
-            "Caixa de ritmos"
-          ]
-        ],
-        [
-          "Pau de chuva",
-          85,
-          [
-            "Rain stick"
-          ]
-        ],
-        [
-          "Alfaia",
-          85,
-          [
-            "Maracatu alfaia"
-          ]
-        ],
-        [
-          "Tamborim",
-          85
-        ],
-        [
-          "Trompa",
-          85
-        ],
-        [
-          "Marimba",
-          85
-        ],
-        [
-          "Bongô",
-          85,
-          [
-            "Bongo"
-          ]
-        ],
-        [
-          "Castanhola",
-          85,
-          [
-            "Castanholas"
-          ]
-        ],
-        [
-          "Prato",
-          85,
-          [
-            "Pratos",
-            "Prato de choque",
-            "Címbalo",
-            "Címbalos"
-          ]
-        ],
-        [
-          "Sitar",
-          85
-        ],
-        [
-          "Alaúde",
-          85
-        ],
-        [
-          "Kalimba",
-          85
-        ],
-        [
-          "Melódica",
-          85,
-          [
-            "Escaleta"
-          ]
+          60
         ],
         [
           "Cítara",
-          85
-        ],
-        [
-          "Corne inglês",
-          85
-        ],
-        [
-          "Clarone",
-          85,
-          [
-            "Clarinete baixo"
-          ]
-        ],
-        [
-          "Saxofone soprano",
-          85
-        ],
-        [
-          "Saxofone barítono",
-          85
-        ],
-        [
-          "Cornetim",
-          85
-        ],
-        [
-          "Bombardino",
-          85
-        ],
-        [
-          "Eufônio",
-          85
-        ],
-        [
-          "Flugelhorn",
-          85,
-          [
-            "Fliscorne"
-          ]
-        ],
-        [
-          "Sousafone",
-          85
-        ],
-        [
-          "Celesta",
-          85
-        ],
-        [
-          "Sinos tubulares",
-          85
-        ],
-        [
-          "Carrilhão",
-          85
-        ],
-        [
-          "Repique de mão",
-          85
-        ],
-        [
-          "Repique de anel",
-          85
-        ],
-        [
-          "Tarol",
-          85
-        ],
-        [
-          "Darbuka",
-          85,
-          [
-            "Derbake"
-          ]
-        ],
-        [
-          "Tabla",
-          85
-        ],
-        [
-          "Taiko",
-          85
-        ],
-        [
-          "Steel drum",
-          85,
-          [
-            "Tambor de aço"
-          ]
-        ],
-        [
-          "Handpan",
-          85
-        ],
-        [
-          "Mbira",
-          85
-        ],
-        [
-          "Kora",
-          85
-        ],
-        [
-          "Cavaco",
-          85
-        ],
-        [
-          "Guitarra havaiana",
-          85
-        ],
-        [
-          "Steel guitar",
-          85
-        ],
-        [
-          "Dobro",
-          85
-        ],
-        [
-          "Lap steel",
-          85
-        ],
-        [
-          "Pedal steel",
-          85
-        ],
-        [
-          "Violão de doze cordas",
-          85,
-          [
-            "Violão 12 cordas"
-          ]
-        ],
-        [
-          "Viola de cocho",
-          85
-        ],
-        [
-          "Harpa celta",
-          85
-        ],
-        [
-          "Dulcimer",
-          85
-        ],
-        [
-          "Shamisen",
-          85,
-          [
-            "Shamissen"
-          ]
-        ],
-        [
-          "Guzheng",
-          85
-        ],
-        [
-          "Erhu",
-          85
-        ],
-        [
-          "Oud",
-          85,
-          [
-            "Ud"
-          ]
-        ],
-        [
-          "Bouzouki",
-          85,
-          [
-            "Buzuki"
-          ]
-        ],
-        [
-          "Mandola",
-          85
-        ],
-        [
-          "Vihuela",
-          85
-        ],
-        [
-          "Quena",
-          85
-        ],
-        [
-          "Shakuhachi",
-          85
-        ],
-        [
-          "Duduk",
-          85
-        ],
-        [
-          "Charamela",
-          85
-        ],
-        [
-          "Trompa de caça",
-          85
-        ],
-        [
-          "Harmônio",
-          85
-        ],
-        [
-          "Clavicórdio",
-          85
-        ],
-        [
-          "Fender Rhodes",
-          85,
-          [
-            "Rhodes"
-          ]
-        ],
-        [
-          "Mellotron",
-          85
-        ],
-        [
-          "Moog",
-          85
-        ],
-        [
-          "Adufe",
-          85
-        ],
-        [
-          "Trompete piccolo",
-          85
-        ],
-        [
-          "Bodhrán",
-          85
-        ],
-        [
-          "Balafon",
-          85,
-          [
-            "Balafone"
-          ]
-        ],
-        [
-          "Ngoni",
-          85
-        ],
-        [
-          "Bandola",
-          85
-        ],
-        [
-          "Bandurria",
-          85
-        ],
-        [
-          "Cuatro",
-          85
-        ],
-        [
-          "Tiple",
-          85
-        ],
-        [
-          "Requinto",
-          85
-        ],
-        [
-          "Viola de arame",
-          85
-        ],
-        [
-          "Viola d'amore",
-          85
-        ],
-        [
-          "Violone",
-          85
-        ],
-        [
-          "Rebec",
-          85
-        ],
-        [
-          "Saltério",
-          85
-        ],
-        [
-          "Biwa",
-          85
-        ],
-        [
-          "Pipa",
-          85
-        ],
-        [
-          "Guqin",
-          85
-        ],
-        [
-          "Sarod",
-          85
-        ],
-        [
-          "Sarangi",
-          85
-        ],
-        [
-          "Veena",
-          85,
-          [
-            "Vina"
-          ]
-        ],
-        [
-          "Santur",
-          85
-        ],
-        [
-          "Saz",
-          85
-        ],
-        [
-          "Domra",
-          85
-        ],
-        [
-          "Teorba",
-          85,
-          [
-            "Tiorba"
-          ]
-        ],
-        [
-          "Cornamusa",
-          85
-        ],
-        [
-          "Zampoña",
-          85
-        ],
-        [
-          "Dizi",
-          85
-        ],
-        [
-          "Ney",
-          85,
-          [
-            "Nay"
-          ]
-        ],
-        [
-          "Shehnai",
-          85
-        ],
-        [
-          "Cromorno",
-          85
-        ],
-        [
-          "Sacabuxa",
-          85
-        ],
-        [
-          "Serpentão",
-          85
-        ],
-        [
-          "Oficleide",
-          85
-        ],
-        [
-          "Cornetto",
-          85
-        ],
-        [
-          "Espineta",
-          85
-        ],
-        [
-          "Virginal",
-          85
-        ],
-        [
-          "Wurlitzer",
-          85
-        ],
-        [
-          "Ondas Martenot",
-          85
-        ],
-        [
-          "Harmônica de vidro",
-          85,
-          [
-            "Armônica de vidro"
-          ]
-        ],
-        [
-          "Bendir",
-          85
-        ],
-        [
-          "Daf",
-          85
-        ],
-        [
-          "Riq",
-          85
-        ],
-        [
-          "Pandero",
-          85
-        ],
-        [
-          "Bombo legüero",
-          85
-        ],
-        [
-          "Banjolele",
-          85
-        ],
-        [
-          "Zurna",
           85
         ]
       ]
@@ -460332,6 +459542,14 @@
         [
           "Gato doméstico",
           10
+        ],
+        [
+          "Himalaio",
+          60
+        ],
+        [
+          "Colorpoint",
+          60
         ]
       ]
     },
@@ -587586,6 +586804,10 @@
           10
         ],
         [
+          "Retângulo",
+          10
+        ],
+        [
           "Pentágono",
           15
         ],
@@ -587595,35 +586817,55 @@
         ],
         [
           "Heptágono",
-          60
+          30
         ],
         [
           "Octógono",
           30
         ],
         [
-          "Eneágono",
-          85
+          "Nonágono",
+          60
         ],
         [
           "Decágono",
           60
         ],
         [
-          "Dodecágono",
-          85
-        ],
-        [
-          "Retângulo",
+          "Círculo",
           10
         ],
         [
           "Losango",
-          30
+          15
         ],
         [
           "Trapézio",
+          15
+        ],
+        [
+          "Paralelogramo",
           30
+        ],
+        [
+          "Dodecágono",
+          60
+        ],
+        [
+          "Icosaedro",
+          85
+        ],
+        [
+          "Tetraedro",
+          60
+        ],
+        [
+          "Cubo",
+          15
+        ],
+        [
+          "Pirâmide",
+          15
         ]
       ]
     },
@@ -587642,8 +586884,16 @@
           10
         ],
         [
+          "1ª Guerra Mundial",
+          10
+        ],
+        [
+          "2ª Guerra Mundial",
+          10
+        ],
+        [
           "Guerra Fria",
-          30
+          15
         ],
         [
           "Guerra do Vietnã",
@@ -587651,15 +586901,43 @@
         ],
         [
           "Guerra da Coreia",
-          60
+          30
+        ],
+        [
+          "Guerra do Golfo",
+          30
         ],
         [
           "Guerra do Iraque",
           30
         ],
         [
-          "Guerra do Afeganistão",
+          "Guerra da Crimeia",
+          60
+        ],
+        [
+          "Guerra dos Sete Anos",
+          60
+        ],
+        [
+          "Guerra Franco-Prussiana",
+          60
+        ],
+        [
+          "Guerra Civil Americana",
           30
+        ],
+        [
+          "Guerra Civil Espanhola",
+          60
+        ],
+        [
+          "Guerra dos Bôeres",
+          85
+        ],
+        [
+          "Guerra Russo-Japonesa",
+          60
         ]
       ]
     },
@@ -587782,7 +587060,11 @@
       "br": true,
       "r": [
         [
-          "Independência do Brasil",
+          "Descobrimento do Brasil",
+          10
+        ],
+        [
+          "Independência",
           10
         ],
         [
@@ -587790,19 +587072,15 @@
           15
         ],
         [
-          "Abolição da Escravatura",
-          10
-        ],
-        [
-          "Descobrimento do Brasil",
-          10
+          "Abolição da Escravidão",
+          15
         ],
         [
           "Inconfidência Mineira",
           30
         ],
         [
-          "Revolução Farroupilha",
+          "Revolta da Vacina",
           60
         ],
         [
@@ -587810,15 +587088,39 @@
           30
         ],
         [
-          "Constituição de 1988",
+          "Guerra dos Farrapos",
+          60
+        ],
+        [
+          "Cabanagem",
+          60
+        ],
+        [
+          "Balaiada",
+          60
+        ],
+        [
+          "Sabinada",
+          85
+        ],
+        [
+          "Revolução de 1930",
           30
         ],
         [
-          "Plano Real",
+          "Estado Novo",
           30
+        ],
+        [
+          "Golpe de 1964",
+          15
         ],
         [
           "Diretas Já",
+          30
+        ],
+        [
+          "Impeachment de Collor",
           30
         ],
         [
@@ -587826,8 +587128,16 @@
           15
         ],
         [
-          "Revolução de 1930",
-          60
+          "Constituição de 1988",
+          15
+        ],
+        [
+          "Plano Real",
+          30
+        ],
+        [
+          "Descobrimento",
+          10
         ]
       ]
     },
@@ -587860,6 +587170,26 @@
         [
           "Antártida",
           30
+        ],
+        [
+          "América do Sul",
+          15
+        ],
+        [
+          "América do Norte",
+          15
+        ],
+        [
+          "América Central",
+          30
+        ],
+        [
+          "África",
+          10
+        ],
+        [
+          "Europa",
+          10
         ]
       ]
     },
@@ -587874,6 +587204,10 @@
           10
         ],
         [
+          "K2",
+          30
+        ],
+        [
           "Kilimanjaro",
           15
         ],
@@ -587886,11 +587220,15 @@
           30
         ],
         [
+          "Matterhorn",
+          30
+        ],
+        [
           "Fuji",
           15
         ],
         [
-          "Matterhorn",
+          "Elbrus",
           60
         ],
         [
@@ -587899,11 +587237,55 @@
         ],
         [
           "Pico da Neblina",
-          60
+          30
         ],
         [
           "Pico da Bandeira",
           30
+        ],
+        [
+          "Serra do Mar",
+          30
+        ],
+        [
+          "Serra da Mantiqueira",
+          30
+        ],
+        [
+          "Alpes",
+          15
+        ],
+        [
+          "Himalaia",
+          15
+        ],
+        [
+          "Andes",
+          15
+        ],
+        [
+          "Rochosas",
+          30
+        ],
+        [
+          "Apalaches",
+          60
+        ],
+        [
+          "Atlas",
+          60
+        ],
+        [
+          "Pirineus",
+          60
+        ],
+        [
+          "Cáucaso",
+          60
+        ],
+        [
+          "Urais",
+          60
         ]
       ]
     },
@@ -588144,6 +587526,26 @@
         [
           "Mata Atlantica",
           15
+        ],
+        [
+          "Floresta Amazônica",
+          15
+        ],
+        [
+          "Campos Sulinos",
+          60
+        ],
+        [
+          "Restinga",
+          85
+        ],
+        [
+          "Manguezal",
+          60
+        ],
+        [
+          "Caatinga",
+          30
         ]
       ]
     },
@@ -588382,11 +587784,11 @@
       "br": false,
       "r": [
         [
-          "Baleia",
+          "Tubarão",
           10
         ],
         [
-          "Tubarão",
+          "Baleia",
           10
         ],
         [
@@ -588402,6 +587804,34 @@
           30
         ],
         [
+          "Caranguejo",
+          15
+        ],
+        [
+          "Lagosta",
+          30
+        ],
+        [
+          "Camarão",
+          15
+        ],
+        [
+          "Sardinha",
+          15
+        ],
+        [
+          "Atum",
+          30
+        ],
+        [
+          "Salmão",
+          30
+        ],
+        [
+          "Bacalhau",
+          30
+        ],
+        [
           "Cavalo-marinho",
           30
         ],
@@ -588410,15 +587840,15 @@
           15
         ],
         [
-          "Tartaruga marinha",
-          15
-        ],
-        [
-          "Orca",
+          "Ouriço",
           30
         ],
         [
-          "Arraia",
+          "Água-viva",
+          15
+        ],
+        [
+          "Coral",
           30
         ],
         [
@@ -588426,12 +587856,36 @@
           30
         ],
         [
-          "Krill",
-          85
+          "Peixe-boi",
+          30
         ],
         [
-          "Medusa",
+          "Leão-marinho",
+          30
+        ],
+        [
+          "Foca",
+          30
+        ],
+        [
+          "Morsa",
           60
+        ],
+        [
+          "Narval",
+          60
+        ],
+        [
+          "Orca",
+          15
+        ],
+        [
+          "Baleia-azul",
+          30
+        ],
+        [
+          "Baleia-jubarte",
+          30
         ]
       ]
     },
@@ -588463,7 +587917,7 @@
         ],
         [
           "Coelho",
-          30
+          15
         ],
         [
           "Tartaruga",
@@ -588471,14 +587925,82 @@
         ],
         [
           "Porquinho-da-índia",
+          30
+        ],
+        [
+          "Periquito",
+          30
+        ],
+        [
+          "Canário",
+          30
+        ],
+        [
+          "Calopsita",
+          30
+        ],
+        [
+          "Papagaio",
+          30
+        ],
+        [
+          "Iguana",
+          60
+        ],
+        [
+          "Cobra",
+          60
+        ],
+        [
+          "Lagarto",
+          60
+        ],
+        [
+          "Chinchila",
           60
         ],
         [
           "Furão",
-          85
+          60
         ],
         [
-          "Iguana",
+          "Mini porco",
+          60
+        ],
+        [
+          "Cavalo",
+          15
+        ],
+        [
+          "Pônei",
+          30
+        ],
+        [
+          "Galinha",
+          30
+        ],
+        [
+          "Pato",
+          30
+        ],
+        [
+          "Ganso",
+          60
+        ],
+        [
+          "Ovelha",
+          60
+        ],
+        [
+          "Cabra",
+          60
+        ],
+        [
+          "Vaca",
+          30
+        ],
+        [
+          "Bode",
           60
         ]
       ]
@@ -588489,6 +588011,10 @@
       "cat": "Matemática",
       "br": false,
       "r": [
+        [
+          "Soma",
+          10
+        ],
         [
           "Adição",
           10
@@ -588511,7 +588037,11 @@
         ],
         [
           "Radiciação",
-          60
+          30
+        ],
+        [
+          "Exponenciação",
+          30
         ],
         [
           "Logaritmo",
@@ -588519,11 +588049,47 @@
         ],
         [
           "Derivada",
-          85
+          60
         ],
         [
           "Integral",
+          60
+        ],
+        [
+          "Fatorial",
+          30
+        ],
+        [
+          "Porcentagem",
+          15
+        ],
+        [
+          "Média",
+          15
+        ],
+        [
+          "Raiz Quadrada",
+          15
+        ],
+        [
+          "Equação",
+          15
+        ],
+        [
+          "Função",
+          30
+        ],
+        [
+          "Matriz",
+          60
+        ],
+        [
+          "Determinante",
           85
+        ],
+        [
+          "Limite",
+          60
         ]
       ]
     },
@@ -588542,23 +588108,23 @@
           30
         ],
         [
+          "Arquimedes",
+          30
+        ],
+        [
           "Newton",
-          10
+          15
+        ],
+        [
+          "Euler",
+          30
         ],
         [
           "Gauss",
           30
         ],
         [
-          "Euler",
-          60
-        ],
-        [
-          "Fibonacci",
-          30
-        ],
-        [
-          "Arquimedes",
+          "Leibniz",
           30
         ],
         [
@@ -588566,12 +588132,68 @@
           30
         ],
         [
+          "Fermat",
+          60
+        ],
+        [
+          "Pascal",
+          30
+        ],
+        [
+          "Lagrange",
+          60
+        ],
+        [
+          "Laplace",
+          60
+        ],
+        [
+          "Fourier",
+          60
+        ],
+        [
+          "Riemann",
+          60
+        ],
+        [
+          "Hilbert",
+          60
+        ],
+        [
+          "Gödel",
+          60
+        ],
+        [
+          "Turing",
+          30
+        ],
+        [
+          "von Neumann",
+          60
+        ],
+        [
           "Ramanujan",
+          60
+        ],
+        [
+          "Cantor",
+          60
+        ],
+        [
+          "Bernoulli",
+          60
+        ],
+        [
+          "Cauchy",
+          60
+        ],
+        [
+          "Weierstrass",
           85
         ],
         [
-          "Ada Lovelace",
-          60
+          "Noether",
+          85
         ]
       ]
     },
@@ -588594,11 +588216,11 @@
           10
         ],
         [
-          "União Soviética",
-          15
+          "França",
+          10
         ],
         [
-          "Japão",
+          "União Soviética",
           15
         ],
         [
@@ -588606,7 +588228,11 @@
           15
         ],
         [
-          "França",
+          "Japão",
+          15
+        ],
+        [
+          "Brasil",
           15
         ],
         [
@@ -588618,7 +588244,7 @@
           30
         ],
         [
-          "Brasil",
+          "Austrália",
           30
         ],
         [
@@ -588626,8 +588252,48 @@
           30
         ],
         [
-          "Austrália",
+          "Índia",
           30
+        ],
+        [
+          "África do Sul",
+          60
+        ],
+        [
+          "Nova Zelândia",
+          60
+        ],
+        [
+          "Holanda",
+          30
+        ],
+        [
+          "Bélgica",
+          30
+        ],
+        [
+          "Noruega",
+          60
+        ],
+        [
+          "Dinamarca",
+          60
+        ],
+        [
+          "Finlândia",
+          60
+        ],
+        [
+          "Hungria",
+          60
+        ],
+        [
+          "Romênia",
+          60
+        ],
+        [
+          "Bulgária",
+          60
         ]
       ]
     },
@@ -588639,22 +588305,22 @@
       "r": [
         [
           "Napoleão",
-          10
-        ],
-        [
-          "Júlio César",
-          10
-        ],
-        [
-          "Alexandre, o Grande",
           15
         ],
         [
-          "Cleópatra",
-          10
+          "Alexandre o Grande",
+          15
         ],
         [
-          "Pedro II",
+          "Júlio César",
+          15
+        ],
+        [
+          "Augusto",
+          30
+        ],
+        [
+          "Carlos Magno",
           30
         ],
         [
@@ -588666,15 +588332,75 @@
           30
         ],
         [
-          "Carlos Magno",
-          60
-        ],
-        [
-          "Genghis Khan",
+          "Elizabeth I",
           30
         ],
         [
-          "Rainha Vitória",
+          "Victoria",
+          30
+        ],
+        [
+          "Pedro I",
+          15
+        ],
+        [
+          "Pedro II",
+          15
+        ],
+        [
+          "D. João VI",
+          30
+        ],
+        [
+          "D. Maria I",
+          60
+        ],
+        [
+          "Cleópatra",
+          15
+        ],
+        [
+          "Nero",
+          30
+        ],
+        [
+          "Calígula",
+          30
+        ],
+        [
+          "Constantino",
+          30
+        ],
+        [
+          "Justiniano",
+          60
+        ],
+        [
+          "Carlos V",
+          60
+        ],
+        [
+          "Filipe II",
+          60
+        ],
+        [
+          "Luís XVI",
+          30
+        ],
+        [
+          "Frederico o Grande",
+          60
+        ],
+        [
+          "Catarina a Grande",
+          30
+        ],
+        [
+          "Ivan o Terrível",
+          30
+        ],
+        [
+          "Pedro o Grande",
           30
         ]
       ]
@@ -588698,6 +588424,10 @@
           15
         ],
         [
+          "Francês",
+          30
+        ],
+        [
           "Alemão",
           30
         ],
@@ -588710,15 +588440,51 @@
           30
         ],
         [
-          "Língua de sinais",
+          "Chinês",
+          30
+        ],
+        [
+          "Árabe",
           60
         ],
         [
-          "Tupi-Guarani",
+          "Coreano",
           60
         ],
         [
-          "Iorubá",
+          "Russo",
+          60
+        ],
+        [
+          "Tupi",
+          30
+        ],
+        [
+          "Guarani",
+          60
+        ],
+        [
+          "Nheengatu",
+          60
+        ],
+        [
+          "Libras",
+          15
+        ],
+        [
+          "Português Brasileiro",
+          10
+        ],
+        [
+          "Yorubá",
+          85
+        ],
+        [
+          "Kimbundu",
+          85
+        ],
+        [
+          "Kikongo",
           85
         ]
       ]
@@ -588730,16 +588496,16 @@
       "br": true,
       "r": [
         [
-          "Natal",
-          10
-        ],
-        [
           "Ano Novo",
           10
         ],
         [
-          "Independência do Brasil",
+          "Carnaval",
           10
+        ],
+        [
+          "Páscoa",
+          15
         ],
         [
           "Tiradentes",
@@ -588750,8 +588516,8 @@
           15
         ],
         [
-          "Proclamação da República",
-          15
+          "Independência",
+          10
         ],
         [
           "Nossa Senhora Aparecida",
@@ -588759,11 +588525,39 @@
         ],
         [
           "Finados",
+          15
+        ],
+        [
+          "Proclamação da República",
+          15
+        ],
+        [
+          "Natal",
+          10
+        ],
+        [
+          "Consciência Negra",
           30
         ],
         [
-          "Carnaval",
-          10
+          "Dia das Crianças",
+          15
+        ],
+        [
+          "Dia das Mães",
+          15
+        ],
+        [
+          "Dia dos Pais",
+          15
+        ],
+        [
+          "Corpus Christi",
+          30
+        ],
+        [
+          "Sexta-feira Santa",
+          15
         ]
       ]
     },
@@ -588820,6 +588614,18 @@
         [
           "Jupiter",
           15
+        ],
+        [
+          "Saturno",
+          15
+        ],
+        [
+          "Urano",
+          30
+        ],
+        [
+          "Netuno",
+          30
         ]
       ]
     }
