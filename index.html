@@ -3,11 +3,213 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4fbf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f2423" media="(prefers-color-scheme: dark)">
   <title>Krillion BR — garimpe as respostas mais raras</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="7 perguntas, 25 segundos cada. Quanto mais rara a resposta, mais ouro.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><ellipse cx='20' cy='24' rx='18' ry='9' fill='%23c99858'/><circle cx='20' cy='20' r='7' fill='%23f4b400'/></svg>">
+  <link rel="stylesheet" href="css/style.css?v=20261215e">
 </head>
 <body>
-  <div id="app"></div>
-  <script src="js/app.js"></script>
+  <canvas id="fundo" aria-hidden="true"></canvas>
+  <div id="mp-conta" class="mp-conta" hidden aria-live="assertive"><small id="mp-conta-txt"></small><b id="mp-conta-n">5</b></div>
+  <main id="app">
+
+    <!-- INÍCIO -->
+    <section id="tela-inicio" class="tela ativa">
+      <div class="ini-cena">
+        <div class="sol" aria-hidden="true"></div>
+        <div class="nuvens" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="placa"><h1>Krillion <span>BR</span></h1></div>
+        <p class="sub">7 perguntas · 25 segundos<br>quanto mais rara a resposta, mais ouro</p>
+        <svg class="boca" viewBox="0 0 375 230" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+          <g class="morro-ext"><path d="M-3000 130 Q-1600 40 -700 95 Q-260 120 1 70 V230 H-3000Z" fill="#b98d58"/><path d="M374 70 Q635 120 1075 95 Q1975 40 3375 130 V230 H374Z" fill="#b98d58"/><path d="M-3000 170 Q-1300 95 -450 135 Q-160 150 -9 100 V230 H-3000Z" fill="#a57b4f"/><path d="M384 100 Q535 150 825 135 Q1675 95 3375 170 V230 H384Z" fill="#a57b4f"/></g>
+          <path d="M0 70 Q90 10 187 20 Q290 10 375 70 V230 H0Z" fill="#b98d58"/>
+          <path d="M-10 100 Q120 60 187 65 Q260 60 385 100 V230 H-10Z" fill="#a57b4f"/>
+          <path d="M110 230 V80 Q187 20 265 80 V230Z" fill="#2a2124"/>
+          <defs><radialGradient id="g-luz" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#ffcf5a" stop-opacity=".75"/><stop offset=".45" stop-color="#ff9d2e" stop-opacity=".25"/><stop offset="1" stop-color="#ff9d2e" stop-opacity="0"/></radialGradient>
+          <radialGradient id="g-lamp" r="50%"><stop offset="0" stop-color="#fff2b0"/><stop offset=".35" stop-color="#ffc23d" stop-opacity=".8"/><stop offset="1" stop-color="#ffb400" stop-opacity="0"/></radialGradient></defs>
+          <path class="luz" d="M110 230 V80 Q187 20 265 80 V230Z" fill="url(#g-luz)"/>
+          <path d="M110 230 V80 Q187 20 265 80 V230" fill="none" stroke="#6b4320" stroke-width="16"/>
+          <rect x="96" y="72" width="183" height="18" rx="4" fill="#8a5a2b"/>
+          <g stroke="#6b4320" stroke-width="5"><line x1="146" y1="232" x2="168" y2="120"/><line x1="229" y1="232" x2="207" y2="120"/></g>
+          <g stroke="#8a5a2b" stroke-width="5"><line x1="158" y1="200" x2="217" y2="200"/><line x1="152" y1="226" x2="223" y2="226"/><line x1="162" y1="175" x2="213" y2="175"/><line x1="165" y1="150" x2="210" y2="150"/></g>
+          <g class="carrinho-ini" transform="translate(160 112)"><path d="M0 6 H56 L50 28 H6Z" fill="#8a5a2b" stroke="#5c3a1a" stroke-width="2.5"/><g fill="#f4b400" stroke="#b07f00" stroke-width="1.5"><circle cx="16" cy="4" r="6"/><circle cx="30" cy="1" r="7"/><circle cx="43" cy="5" r="5.5"/></g><circle cx="15" cy="32" r="4.5" fill="#333"/><circle cx="41" cy="32" r="4.5" fill="#333"/></g>
+          <g class="lampioes"><line x1="104" y1="90" x2="104" y2="104" stroke="#3a2412" stroke-width="2"/><circle class="lampiao" cx="104" cy="110" r="16" fill="url(#g-lamp)"/><rect x="99" y="103" width="10" height="13" rx="2" fill="#ffd45c" stroke="#5c3a1a" stroke-width="2"/>
+          <line x1="271" y1="90" x2="271" y2="104" stroke="#3a2412" stroke-width="2"/><circle class="lampiao" cx="271" cy="110" r="16" fill="url(#g-lamp)" style="animation-delay:-.8s"/><rect x="266" y="103" width="10" height="13" rx="2" fill="#ffd45c" stroke="#5c3a1a" stroke-width="2"/></g>
+          <g class="faisca" fill="#ffd45c"><circle cx="128" cy="120" r="3"/><circle cx="248" cy="150" r="3"/><circle cx="135" cy="185" r="2.5"/><circle cx="244" cy="205" r="2"/></g>
+        </svg>
+        <div class="ini-chao">
+        <div class="botoes">
+          <button id="btn-diario" class="pri">Desafio do dia <small id="lbl-dia"></small></button>
+          <button id="btn-livre" class="sec">Modo livre</button>
+          <button id="btn-amigos" class="sec amigos">👥 Jogar com amigos</button>
+        </div>
+        <p id="aviso-diario" class="aviso oculto"></p>
+        <div id="media" class="ini-rodape">
+          <span><small>Sua média</small><b id="media-valor">—</b></span>
+          <span><small>Sequência</small><b id="ini-seq">—</b></span>
+          <p id="media-det" class="media-det"></p>
+        </div>
+        </div>
+      </div>
+      <details class="card regras">
+        <summary>Como funciona</summary>
+        <p>Dê uma resposta <b>válida</b> antes do tempo acabar. Errou? Tente outra! Quanto menos gente pensaria na sua resposta, mais fundo o carrinho desce — e mais ela vale:</p>
+        <ul id="lista-faixas" class="faixas"></ul>
+      </details>
+    </section>
+
+    <!-- PERGUNTA -->
+    <section id="tela-jogo" class="tela">
+      <div class="cena-ceu jg-ceu">
+        <div class="nuvens" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="topo">
+          <span id="progresso" class="tag-madeira">1/7</span>
+          <span id="tempo" class="tempo tag-madeira" aria-hidden="true">25</span>
+          <span id="placar" class="pts tag-madeira"></span>
+        </div>
+        <div class="trilho" aria-hidden="true">
+          <div class="dormentes"></div>
+          <div id="barra" class="cheio"></div>
+          <span id="carrinho" class="carrinho"><svg viewBox="0 0 60 44"><path d="M6 14 H54 L48 34 H12Z" fill="#8a5a2b" stroke="#5c3a1a" stroke-width="2.5"/><path d="M11 22 H49" stroke="#6b4320" stroke-width="2"/><g fill="#f4b400" stroke="#b07f00" stroke-width="1.5"><circle cx="20" cy="11" r="6"/><circle cx="31" cy="8" r="7"/><circle cx="42" cy="12" r="5.5"/></g><circle cx="20" cy="38" r="5" fill="#3d3d3d"/><circle cx="40" cy="38" r="5" fill="#3d3d3d"/><circle cx="20" cy="38" r="1.8" fill="#aaa"/><circle cx="40" cy="38" r="1.8" fill="#aaa"/></svg></span>
+        </div>
+        <div id="placa-q" class="placa-papel">
+          <p id="categoria" class="cat"></p>
+          <h2 id="pergunta"></h2>
+        </div>
+      </div>
+      <div class="cena-chao jg-chao">
+        <form id="form-resposta" autocomplete="off">
+          <input id="campo" type="text" placeholder="Sua resposta…" autocapitalize="off" spellcheck="false" enterkeyhint="send" aria-label="Sua resposta">
+          <button type="submit" class="pri">⛏ Garimpar</button>
+        </form>
+        <p id="feedback" class="feedback" role="status"></p>
+        <div id="correcao" class="correcao" role="status" hidden>
+          <p><span id="corr-digitado" class="corr-de"></span> <span class="seta">→</span> corrige para <strong id="corr-lista"></strong></p>
+          <p class="corr-dica">envie de novo para confirmar · ou edite</p>
+          <button id="corr-sim" type="button" class="sec">Confirmar</button>
+        </div>
+        <button id="btn-pular" class="link">Desistir desta pergunta</button>
+        <svg class="estratos" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 30 C70 18 130 40 200 30 S330 18 400 32 V150 H0Z" class="es1"/>
+          <path d="M0 70 C80 58 150 82 220 70 S340 60 400 74 V150 H0Z" class="es2"/>
+          <path d="M0 110 C90 100 160 120 240 110 S350 102 400 114 V150 H0Z" class="es3"/>
+          <g class="minerio"><circle cx="40" cy="52" r="4" fill="#e9edf3"/><circle cx="300" cy="48" r="3" fill="#e9edf3"/><circle cx="120" cy="92" r="4.5" fill="#f6c33a"/>
+            <circle cx="350" cy="90" r="3.5" fill="#f6c33a"/><path d="M210 128 l6-8 6 8-6 9z" fill="#3fbf7f"/><path d="M70 132 l5-7 5 7-5 8z" fill="#7fd3ff"/><circle cx="260" cy="96" r="2.5" fill="#f6c33a"/></g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- REVELAÇÃO -->
+    <section id="tela-revela" class="tela">
+      <div class="cena-ceu rev-ceu">
+        <p class="rev-q"><span id="rev-categoria" class="cat"></span> <span id="rev-pergunta"></span></p>
+        <div id="rev-resposta" class="placa-papel rev-resposta"></div>
+      </div>
+      <div id="mina" class="mina"></div>
+      <div id="rev-detalhe" class="rev-det">
+        <div id="rev-resultado" class="card achado"></div>
+        <div id="rev-raras-card" class="card ledger">
+          <p class="label">Pepitas que valiam mais</p>
+          <ul id="rev-raras" class="raras"></ul>
+        </div>
+        <div id="mp-rodada" class="card ledger mp-rodada" hidden>
+          <p class="label"><span id="mp-rod-tit">Rodada</span><span id="mp-rod-st" class="mp-st"></span></p>
+          <table class="mp-tab">
+            <thead><tr><th></th><th>Garimpeiro</th><th>Resposta</th><th>Rodada</th><th>Total</th></tr></thead>
+            <tbody id="mp-rod-lista"></tbody>
+          </table>
+          <div id="mp-prox" class="mp-prox" hidden><span id="mp-prox-txt"></span><i><b id="mp-prox-barra"></b></i></div>
+        </div>
+        <button id="btn-proxima" class="pri">Próxima</button>
+        <div id="rev-placar" class="placar"></div>
+      </div>
+    </section>
+
+
+    <!-- SALA (multiplayer) -->
+    <section id="tela-sala" class="tela">
+      <div class="cena-ceu sala-ceu">
+        <div class="nuvens" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="placa"><h1>Jogar com amigos</h1></div>
+        <p class="sub">de 2 a 6 garimpeiros · as mesmas 7 perguntas · quem fizer mais pontos vence</p>
+      </div>
+      <div class="cena-chao sala-chao">
+        <div id="sala-carregando" class="sala-bloco"><p class="aviso">Conectando…</p></div>
+        <div id="sala-indisp" class="sala-bloco" hidden>
+          <p class="aviso">Não foi possível conectar ao modo com amigos agora. Confira sua internet e tente de novo; em algumas redes (de empresa, por exemplo) a conexão direta entre navegadores é bloqueada.</p>
+        </div>
+        <div id="sala-entrada" class="sala-bloco" hidden>
+          <label class="rot-campo" for="sala-nick">Seu apelido</label>
+          <input id="sala-nick" type="text" maxlength="18" placeholder="Ex.: Zé Garimpeiro" autocomplete="off">
+          <div class="sala-opcoes">
+            <div class="card ledger sala-opcao">
+              <p class="label">Nova sala</p>
+              <p class="aviso pequeno">Você vira o host e recebe um código de 4 números para os amigos.</p>
+              <button id="btn-criar-sala" class="pri">⛏ Criar sala</button>
+            </div>
+            <div class="card ledger sala-opcao">
+              <p class="label">Já tenho um código</p>
+              <input id="sala-codigo" class="codigo-num" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="0000" autocomplete="off" aria-label="Código da sala (4 números)">
+              <button id="btn-entrar-sala" class="sec">🔑 Entrar na sala</button>
+            </div>
+          </div>
+        </div>
+        <div id="sala-lobby" class="sala-bloco" hidden>
+          <div class="card ledger codigo-card">
+            <p class="label">Código da sala</p>
+            <p id="sala-cod" class="sala-cod">----</p>
+            <p class="aviso pequeno">Mande o código para os amigos entrarem</p>
+          </div>
+          <div class="card ledger">
+            <p class="label">Garimpeiros na sala <span id="sala-conta"></span></p>
+            <ul id="sala-lista" class="sala-lista"></ul>
+          </div>
+          <button id="btn-comecar" class="pri">Começar partida</button>
+          <p id="sala-status" class="aviso"></p>
+        </div>
+        <p id="sala-msg" class="feedback" role="status"></p>
+        <button id="btn-sair-sala" class="link">Voltar ao início</button>
+      </div>
+    </section>
+    <!-- FIM -->
+    <section id="tela-fim" class="tela">
+      <div class="cena-ceu fim-ceu">
+        <div class="nuvens" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="placa"><h1>Fim do garimpo!</h1></div>
+        <p class="total"><span id="fim-total">0</span><small>/700</small></p>
+        <p id="fim-titulo" class="fim-titulo"></p>
+        <div id="fim-placar" class="placar grande"></div>
+      </div>
+      <div id="fim-ranking" class="card ledger ranking" hidden>
+        <p class="label">Ranking da sala</p>
+        <div id="fim-podio" class="mp-podio"></div>
+        <table class="mp-tab mp-final"><thead><tr><th></th><th>Garimpeiro</th><th>Rodadas</th><th>Total</th></tr></thead><tbody id="fim-rank-lista"></tbody></table>
+        <p id="fim-rank-status" class="aviso pequeno"></p>
+      </div>
+      <div class="card ledger">
+        <p class="label">Seu carregamento</p>
+        <ol id="fim-lista" class="lista"></ol>
+      </div>
+      <div class="botoes">
+        <button id="btn-compartilhar" class="pri">Compartilhar resultado</button>
+        <button id="btn-voltar-sala" class="sec" hidden>Voltar para a sala</button>
+        <button id="btn-inicio" class="sec">Voltar ao início</button>
+      </div>
+      <p id="copiado" class="aviso oculto"></p>
+      <p id="sequencia" class="aviso"></p>
+    </section>
+
+  </main>
+  <footer>Krillion BR · versão de testes · inspirado no <a href="https://krillion.io" target="_blank" rel="noopener">Krillion</a></footer>
+  <script src="js/match.js?v=20261215e"></script>
+  <script src="js/fx.js?v=20261215e"></script>
+  <script src="js/mina.js?v=20261215e"></script>
+  <script src="js/sala-p2p.js?v=20261215e"></script>
+  <script src="js/sala.js?v=20261215e"></script>
+  <script src="js/fundo.js?v=20261215e"></script>
+  <script src="js/app.js?v=20261215e"></script>
 </body>
 </html>
